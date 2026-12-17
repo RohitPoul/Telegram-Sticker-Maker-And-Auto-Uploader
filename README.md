@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **Development on this repository has concluded — this project has moved.**
+>
+> Active development now continues in the new native Rust + GPUI rewrite:
+> **[Stickerly — Telegram Sticker Maker](https://github.com/RohitPoul/Stickerly-Telegram-Sticker-Maker)**
+>
+> Stickerly replaces Electron, Python, and ImageMagick with a single ~25 MB GPU-accelerated desktop app, faster media conversion, Windows DPAPI + AES-256-GCM credential protection, and full Pause / Resume / Cancel workflow control.
+>
+> **New repository:** https://github.com/RohitPoul/Stickerly-Telegram-Sticker-Maker
+
 <div align="center">
 
 # Telegram Sticker Maker & Auto Uploader
